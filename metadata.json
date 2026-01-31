@@ -1,0 +1,8 @@
+
+{
+  "name": "EPO Schedule Pro",
+  "description": "Une application avancée de gestion d'emploi du temps pour l'École Polytechnique de Ouagadougou, intégrant des stratégies d'adoption basées sur les modèles TAM et UTAUT.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
